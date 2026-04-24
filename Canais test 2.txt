@@ -1,0 +1,63 @@
+#EXTM3U 
+url-tvg="[epgshare01.online](https://epgshare01.online/epgshare01/epg_rtp_pt.xml.gz,https://iptv-org.github.io/epg/guides/pt.xml.gz,https://i.mjh.nz/Plex/all.xml.gz)" 
+refresh="720"
+
+##### 🇦🇴 Angola #####
+#EXTINF:-1 tvg-id="TVZimbo.ao" tvg-name="TV Zimbo" group-title="Angola" tvg-logo="[zap.co.ao](https://www.zap.co.ao/images/logos/tv_zimbo.png)",TV Zimbo
+[cdn.live.br1.jmvstream.com](https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8)
+#EXTINF:-1 tvg-id="TPANoticias.ao" tvg-name="TPA Notícias" group-title="Angola" tvg-logo="[zap.co.ao](https://www.zap.co.ao/images/logos/tpa_noticias.png)",TPA Notícias
+[stream-01.cdnangola.net](https://stream-01.cdnangola.net/tpanoticias/playlist.m3u8)
+#EXTINF:-1 tvg-id="TPA1.ao" tvg-name="TPA 1" group-title="Angola" tvg-logo="[zap.co.ao](https://www.zap.co.ao/images/logos/tpa_1.png)",TPA 1
+[stream-01.cdnangola.net](https://stream-01.cdnangola.net/tpa1/playlist.m3u8)
+
+##### 🇵🇹 Portugal #####
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP1" group-title="Portugal" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/5/5f/RTP1_logo_2016.png)",RTP1
+[streaming-live.rtp.pt](https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8)
+#EXTINF:-1 tvg-id="RTP3.pt" tvg-name="RTP3" group-title="Portugal" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/2/25/RTP3_logo_2016.png)",RTP3
+[streaming-live.rtp.pt](https://streaming-live.rtp.pt/liverepeater/rtp3.smil/playlist.m3u8)
+#EXTINF:-1 tvg-id="SIC.pt" tvg-name="SIC" group-title="Portugal" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/6/6e/SIC_Logo_2018.png)",SIC
+[sicstreaming-live.sapo.pt](https://sicstreaming-live.sapo.pt/hls/sic.m3u8)
+#EXTINF:-1 tvg-id="TVI.pt" tvg-name="TVI" group-title="Portugal" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/d/da/TVI_logo_2018.png)",TVI
+[video-auth1.iol.pt](https://video-auth1.iol.pt/live_tvi/live_tvi.m3u8)
+
+##### 🌍 Internacional #####
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="Internacional" tvg-logo="[i.imgur.com](https://i.imgur.com/oRuhKNJ.png)",BBC News
+[vs-hls-uk.live.cf.md.bbci.co.uk](https://vs-hls-uk.live.cf.md.bbci.co.uk/pool_904/live/bbcnews_hd/bbcnews_hd.isml/index.m3u8)
+#EXTINF:-1 tvg-id="France24.en" tvg-name="France 24 English" group-title="Internacional" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/en/0/07/France_24_logo.png)",France 24 English
+[static.france24.com](https://static.france24.com/live/F24_EN_LO_HLS/live_tv.m3u8)
+#EXTINF:-1 tvg-id="DW.de" tvg-name="Deutsche Welle" group-title="Internacional" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/5/5f/Deutsche_Welle_logo.svg)",Deutsche Welle
+[dwamdstream104.akamaized.net](https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8)
+
+##### ⚽ Desporto #####
+#EXTINF:-1 tvg-id="RedBullTV" tvg-name="Red Bull TV" group-title="Desporto" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/e/e5/Red_Bull_TV_logo.png)",Red Bull TV
+[rbmn-live.akamaized.net](https://rbmn-live.akamaized.net/hls/live/590964/boRB/master.m3u8)
+#EXTINF:-1 tvg-id="FuelTV.pt" tvg-name="Fuel TV" group-title="Desporto" tvg-logo="[i.imgur.com](https://i.imgur.com/rfu7f3x.png)",Fuel TV
+[fueltv-fueltv-pt.samsung.wurl.tv](https://fueltv-fueltv-pt.samsung.wurl.tv/manifest/playlist.m3u8)
+#EXTINF:-1 tvg-id="EdgeSport.uk" tvg-name="Edge Sport" group-title="Desporto" tvg-logo="[i.imgur.com](https://i.imgur.com/lFaY5Mn.png)",Edge Sport
+[edgesport-samsunguk.amagi.tv](https://edgesport-samsunguk.amagi.tv/playlist.m3u8)
+
+##### 🎬 Filmes e Séries #####
+#EXTINF:-1 tvg-id="PlutoCinemaClassico.pt" tvg-name="Pluto TV Cinema Clássico" group-title="Cinema" tvg-logo="[i.imgur.com](https://i.imgur.com/hJggoeZ.png)",Pluto TV Cinema Clássico
+[service-stitcher.clusters.pluto.tv](https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f3d26572167df00173f0569/master.m3u8)
+#EXTINF:-1 tvg-id="RakutenSeries.pt" tvg-name="Rakuten TV Séries" group-title="Séries" tvg-logo="[i.imgur.com](https://i.imgur.com/8cKcnqP.png)",Rakuten TV Séries
+[rakuten-series-1-eu.rakuten.wurl.tv](https://rakuten-series-1-eu.rakuten.wurl.tv/playlist.m3u8)
+#EXTINF:-1 tvg-id="RuntimeMovies.pt" tvg-name="Runtime Movies" group-title="Cinema" tvg-logo="[i.imgur.com](https://i.imgur.com/XVbsigb.png)",Runtime Movies
+[runtime.cdn-ssai.plex.tv](https://runtime.cdn-ssai.plex.tv/runtime-networks/runtime_ch-default_all.m3u8)
+
+##### 🎵 Música #####
+#EXTINF:-1 tvg-id="TraceUrban.pt" tvg-name="Trace Urban" group-title="Música" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/b/bd/Trace_Urban_logo_2010.png)",Trace Urban
+[lightning-traceurban-samsunguk.amagi.tv](https://lightning-traceurban-samsunguk.amagi.tv/playlist.m3u8)
+#EXTINF:-1 tvg-id="Qello.pt" tvg-name="Stingray Qello" group-title="Música" tvg-logo="[i.imgur.com](https://i.imgur.com/vGpcEvZ.png)",Stingray Qello
+[dai2.xumo.com](https://dai2.xumo.com/amagi_hls_data_xumo1212A-stingrayqello/CDN/playlist.m3u8)
+
+##### 🧒 Animes & Doramas #####
+#EXTINF:-1 tvg-id="RetroCrush.jp" tvg-name="RetroCrush Anime" group-title="Animes" tvg-logo="[i.imgur.com](https://i.imgur.com/sg9BmdM.png)",RetroCrush Anime
+[dai3fd1zv3toh.cloudfront.net](https://dai3fd1zv3toh.cloudfront.net/live/retrocrush/playlist.m3u8)
+#EXTINF:-1 tvg-id="RakutenViki.kr" tvg-name="Rakuten VIKI Live" group-title="Doramas" tvg-logo="[i.imgur.com](https://i.imgur.com/XwZDLb7.png)",Rakuten VIKI Live
+[rakuten-viki-1-eu.rakuten.wurl.tv](https://rakuten-viki-1-eu.rakuten.wurl.tv/playlist.m3u8)
+
+##### 📰 Notícias #####
+#EXTINF:-1 tvg-id="CNNInternational" tvg-name="CNN International" group-title="Notícias" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/en/7/77/CNN_International_logo.svg)",CNN International
+[cnn-cnninternational-1-eu.rakuten.wurl.tv](https://cnn-cnninternational-1-eu.rakuten.wurl.tv/playlist.m3u8)
+#EXTINF:-1 tvg-id="Euronews.pt" tvg-name="Euronews Portugal" group-title="Notícias" tvg-logo="[upload.wikimedia.org](https://upload.wikimedia.org/wikipedia/commons/3/3f/Euronews_logo_2016.svg)",Euronews PT
+[rakuten-euronews-1-pt.samsung.wurl.tv](https://rakuten-euronews-1-pt.samsung.wurl.tv/playlist.m3u8)
